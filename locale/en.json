@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Full-context compaction summary",
+    "description": "Compaction engine that summarizes the whole current conversation, including the final reply it keeps verbatim, so the checkpoint no longer describes finished work as in progress. Swap it in with the preset rule `set(name, \"dsh-compaction-full-context\")` on the `compaction-basic` row."
+  }
+}

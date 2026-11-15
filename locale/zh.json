@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "全上下文压缩摘要",
+    "description": "压缩引擎：让摘要器读到当前全部上下文（包含它原样保留的最后一条回复），检查点不再把「已经做完的事」写成进行中。用预设规则 `set(name, \"dsh-compaction-full-context\")` 作用在 `compaction-basic` 行即可换上。"
+  }
+}

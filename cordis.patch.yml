@@ -1,0 +1,15 @@
+# dsh-compaction-full-context
+#
+# This bundle is an engine replacement, not an extra row. A preset rule names
+# this package where the shipped engine normally mounts:
+#
+#   presets = all; entry = id: compaction-basic; action = set(name, "dsh-compaction-full-context")
+#
+# The row below stays disabled on purpose: the preset's own compaction row is
+# what mounts the engine, and a second live copy would register a duplicate
+# `compaction` service. The row exists so the bundle is a normal, selectable
+# installation instead of a package with an empty patch.
+- insert:
+    - id: compaction-full-context
+      name: 'dsh-compaction-full-context'
+      disabled: true

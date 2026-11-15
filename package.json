@@ -1,0 +1,56 @@
+{
+  "name": "dsh-compaction-full-context",
+  "version": "0.1.0",
+  "description": "Let context compaction summarize the whole current conversation, including the final assistant reply it keeps verbatim",
+  "type": "module",
+  "license": "MIT",
+  "author": "wannaknowhys",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wannaknowhys/dsh-compaction-full-context.git"
+  },
+  "homepage": "https://github.com/wannaknowhys/dsh-compaction-full-context#readme",
+  "bugs": {
+    "url": "https://github.com/wannaknowhys/dsh-compaction-full-context/issues"
+  },
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/widen.js",
+    "lib/turn-state.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-compaction-basic": ">=0.2.2-rc.3"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "compaction",
+    "context"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
