@@ -1,6 +1,6 @@
 {
   "name": "dsh-compaction-full-context",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Let context compaction summarize the whole current conversation, including the final assistant reply it keeps verbatim",
   "type": "module",
   "license": "MIT",
